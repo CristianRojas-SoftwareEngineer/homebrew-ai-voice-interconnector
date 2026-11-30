@@ -1,6 +1,6 @@
 cask "ai-voice-interconnector" do
-  version "0.47.0"
-  sha256 "d72a550d5a8fcc21dc7e9a9432ad17591a08c9ccb7d37aa9ba2f0a48b335c13d"
+  version "0.48.0"
+  sha256 "122629124521aca593746fa4f5ecea20f48f4725287bcd4cd5a8ce26a3bfb4d9"
 
   url "https://github.com/CristianRojas-SoftwareEngineer/AI-Voice-InterConnector/releases/download/v#{version}/ai-voice-interconnector-#{version}-arm64-macos.tar.gz"
   name "AI Voice-InterConnector"
