@@ -1,6 +1,6 @@
 cask "ai-voice-interconnector" do
-  version "0.52.0"
-  sha256 "2a4b874748d40f1789572497a96b2e6e6bc6aacf5d3ab32b3fe8ebb7d1a80e35"
+  version "0.53.0"
+  sha256 "a3ca1de34653d16ceb0afb0d37f0da8e9504b9d9c43626f30f93cc19ab145e17"
 
   url "https://github.com/CristianRojas-SoftwareEngineer/AI-Voice-InterConnector/releases/download/v#{version}/ai-voice-interconnector-#{version}-arm64-macos.tar.gz"
   name "AI Voice-InterConnector"
@@ -19,15 +19,16 @@ cask "ai-voice-interconnector" do
   zap trash: [
     "~/Library/Caches/ai-voice-interconnector/models",
     "~/Library/Application Support/ai-voice-interconnector",
-    "~/.cache/huggingface/hub/models--CristianRojaas--opus-mt-es-en-ct2-int8",
-    "~/.cache/huggingface/hub/models--CristianRojaas--opus-mt-en-es-ct2-int8",
-    "~/.cache/huggingface/hub/models--istupakov--parakeet-tdt-0.6b-v3-onnx",
-    "~/.cache/huggingface/hub/models--Ceva-IP--DPDFNet",
-    "~/.cache/huggingface/hub/models--Qwen--Qwen3-TTS-12Hz-0.6B-Base",
+    "~/.cache/huggingface/hub/models--CristianRojaas--opus-mt-tc-big-es-en-ct2-int8",
+    "~/.cache/huggingface/hub/models--CristianRojaas--opus-mt-tc-big-en-es-ct2-int8",
+    "~/.cache/huggingface/hub/models--CristianRojaas--parakeet-tdt-0.6b-v3-onnx-int8",
+    "~/.cache/huggingface/hub/models--CristianRojaas--dpdfnet8-48khz-hr-onnx",
+    "~/.cache/huggingface/hub/models--CristianRojaas--qwen3-tts-12hz-0.6b-base",
+    "~/.cache/huggingface/hub/models--CristianRojaas--silero-vad-v6.3-onnx",
   ]
 
   caveats <<~EOS
-    Los modelos de voz (traduccion, sintesis, clonado de voz y transcripcion; unos 3,37 GB)
+    Los modelos de voz (traduccion, sintesis, clonado de voz, transcripcion y deteccion de voz; unos 3,7 GB)
     no vienen incluidos:
     descargalos una sola vez con:
       ai-voice-interconnector setup
